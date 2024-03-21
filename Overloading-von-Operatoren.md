@@ -1,4 +1,3 @@
-# Overloading von Operatoren
 In V können die folgenden Operatoren überladen werden: +, -, * und /.
 
 ``` v
