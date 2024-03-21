@@ -1,0 +1,1 @@
+Um eine Typ-Alias zu definieren, wird die folgende Syntax verwendet `type NewType = ExistingType`.
