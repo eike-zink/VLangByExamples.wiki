@@ -1,4 +1,4 @@
-Datentypen, die die Funktion ˋnextˋ implementieren können in einer ˋforˋ-Schleife verwendet werden.
+Datentypen, die eine eigene Funktion ˋnextˋ implementieren können in einer ˋforˋ-Schleife verwendet werden.
 
 ```v
 struct SquareIterator {
