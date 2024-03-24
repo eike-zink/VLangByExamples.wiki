@@ -1,6 +1,6 @@
 Datentypen, die die Funktion ˋnextˋ implementieren können in einer ˋforˋ-Schleife verwendet werden.
 
-ˋˋˋ v
+```v
 struct SquareIterator {
     arr []int
 mut:
@@ -24,4 +24,4 @@ iter := SquareIterator{
 for squared in iter {
     println(squared)
 }
-ˋˋˋ
+```
